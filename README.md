@@ -818,3 +818,20 @@ This project is licensed under the **MIT License** — see [LICENSE](LICENSE) fi
 - If `yt-dlp` fails, ensure `ffmpeg` is installed and the URL is valid.
 - Check logs in the `worker` and `bot` services for detailed errors.
 
+---
+
+## Sponsor & Support
+
+<div align="center">
+  <table>
+    <tr>
+      <td align="center">
+        <h3>Support This Project</h3>
+        <p>If you find <strong>youtube-auto</strong> helpful, consider supporting ongoing development!</p>
+        <a href="https://paypal.me/m2hgamerz">
+          <img src="https://img.shields.io/badge/Sponsor%20via%20PayPal-paypal.me%2Fm2hgamerz-00457C?style=for-the-badge&logo=paypal&logoColor=white" alt="Sponsor via PayPal" />
+        </a>
+      </td>
+    </tr>
+  </table>
+</div>
